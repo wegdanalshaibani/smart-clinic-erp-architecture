@@ -1,6 +1,6 @@
 # Smart Clinic Management System (Nabdh Al Hayat) — Healthcare ERP Architecture
 
-**Status:** In Production • **Scale:** 3 Healthcare Clinics • **10,000+ Records** • **99.9% Uptime**
+**Status:** In Production • **Scale:** 3 Healthcare Clinics • **10,000+ Records** • **99.9% Uptime** • **Case Study:** [LinkedIn Post](https://www.linkedin.com/posts/wegdan-mohammed-al-shaibani-666426147_aesaeqaeuaeyaerabraepaesaetaebaesaecaepaeyaepaes-activity-7421356338775031808-m9T-)
 
 > *Note: This repository contains the sanitized architecture overview and leadership case study. Production source code and patient data remain private.*
 
